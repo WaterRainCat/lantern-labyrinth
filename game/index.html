@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Labyrinth</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070b18; min-height: 100vh; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: system-ui, sans-serif; color: #9aa6d6; gap: 10px; padding: 18px 0; }
+  canvas { max-width: 96vw; height: auto; border-radius: 16px;
+           box-shadow: 0 18px 60px rgba(0,0,0,.55), 0 0 0 1px #232c52; cursor: pointer; }
+  p { margin: 0; font-size: 14px; }
+  b { color: #eef1ff; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1024" height="680"></canvas>
+<p><b>Lantern Labyrinth</b> — arrow keys / WASD to walk, click a mapped cell to pathfind,
+   P pause · R restart · M mute · H help</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
